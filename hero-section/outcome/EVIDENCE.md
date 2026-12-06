@@ -9,7 +9,7 @@ Recorded by `lp pack check` in the TechRealm sandbox (lp 1.0.7). Re-run it yours
 checks:
   - name: hero-renders-plays-and-pauses
     description: 390px and 1280px (+ reduced motion); fills first viewport, headline fits, video plays (not under reduced motion), pause control, no console errors, no horizontal scroll
-    run: python3 ../tools/check_page.py code --expect ".hero" --steps outcome/fixtures/steps.json --reduced-motion --wait-ms 600
+    run: python3 _shared/tools/check_page.py code --expect ".hero" --steps outcome/fixtures/steps.json --reduced-motion --wait-ms 600
     expect_exit: 0
     expect_regex: "RESULT OK"
     timeout: 180

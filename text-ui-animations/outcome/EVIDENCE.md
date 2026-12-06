@@ -9,7 +9,7 @@ Recorded by `lp pack check` in the TechRealm sandbox (lp 1.0.7). Re-run it yours
 checks:
   - name: animations-run-and-resolve
     description: 390px and 1280px (+ reduced motion); split reveal, accessible labels, scramble resolves, counter exact, marquee duplicated/animated (static under reduced motion), no console errors, no horizontal scroll
-    run: python3 ../tools/check_page.py code --expect "h1" --steps outcome/fixtures/steps.json --reduced-motion
+    run: python3 _shared/tools/check_page.py code --expect "h1" --steps outcome/fixtures/steps.json --reduced-motion
     expect_exit: 0
     expect_regex: "RESULT OK"
     timeout: 240

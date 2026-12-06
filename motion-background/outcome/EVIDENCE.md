@@ -9,7 +9,7 @@ Recorded by `lp pack check` in the TechRealm sandbox (lp 1.0.7). Re-run it yours
 checks:
   - name: backgrounds-render-and-pause
     description: 390px and 1280px (+ reduced motion); shader initialised and drew, DPR capped, video paused off-screen and playing on-screen, motion toggle, no console errors, no horizontal scroll
-    run: python3 ../tools/check_page.py code --expect ".mb-content" --steps outcome/fixtures/steps.json --reduced-motion
+    run: python3 _shared/tools/check_page.py code --expect ".mb-content" --steps outcome/fixtures/steps.json --reduced-motion
     expect_exit: 0
     expect_regex: "RESULT OK"
     timeout: 240

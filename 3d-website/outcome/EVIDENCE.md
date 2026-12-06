@@ -9,7 +9,7 @@ Recorded by `lp pack check` in the TechRealm sandbox (lp 1.0.7). Re-run it yours
 checks:
   - name: scene-renders-and-degrades
     description: 390px and 1280px (+ reduced motion); scene ready or CSS fallback, frames rendered, DPR capped, animates (static under reduced motion), no console errors, no horizontal scroll
-    run: python3 ../tools/check_page.py code --expect "h1" --steps outcome/fixtures/steps.json --reduced-motion --wait-ms 1500
+    run: python3 _shared/tools/check_page.py code --expect "h1" --steps outcome/fixtures/steps.json --reduced-motion --wait-ms 1500
     expect_exit: 0
     expect_regex: "RESULT OK"
     timeout: 300

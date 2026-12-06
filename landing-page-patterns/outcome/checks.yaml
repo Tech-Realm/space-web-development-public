@@ -2,7 +2,7 @@
 checks:
   - name: landing-structure-and-layout
     description: 390px and 1280px; all sections present, one h1, no skipped heading levels, meta/og tags, pricing toggle, FAQ opens, plans stack on phones, no console errors, no horizontal scroll
-    run: python3 ../tools/check_page.py code --expect ".hero h1" --steps outcome/fixtures/steps.json
+    run: python3 _shared/tools/check_page.py code --expect ".hero h1" --steps outcome/fixtures/steps.json
     expect_exit: 0
     expect_regex: "RESULT OK"
     timeout: 180

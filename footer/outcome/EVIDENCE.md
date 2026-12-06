@@ -9,7 +9,7 @@ Recorded by `lp pack check` in the TechRealm sandbox (lp 1.0.7). Re-run it yours
 checks:
   - name: footer-renders-and-form-validates
     description: 390px and 1280px (+ reduced motion); no horizontal scroll, no console errors, newsletter error/success states, responsive columns, back to top
-    run: python3 ../tools/check_page.py code --expect ".site-footer" --steps outcome/fixtures/steps.json --reduced-motion
+    run: python3 _shared/tools/check_page.py code --expect ".site-footer" --steps outcome/fixtures/steps.json --reduced-motion
     expect_exit: 0
     expect_regex: "RESULT OK"
     timeout: 180
