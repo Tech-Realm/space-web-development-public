@@ -1,0 +1,11 @@
+# Run with the pack folder as the working directory.
+checks:
+  - name: backgrounds-render-and-pause
+    description: 390px and 1280px (+ reduced motion); shader initialised and drew, DPR capped, video paused off-screen and playing on-screen, motion toggle, no console errors, no horizontal scroll
+    run: python3 ../tools/check_page.py code --expect ".mb-content" --steps outcome/fixtures/steps.json --reduced-motion
+    expect_exit: 0
+    expect_regex: "RESULT OK"
+    timeout: 240
+rubric:
+  - Text over each background keeps 4.5:1 contrast.
+  - CPU stays idle when no background section is on screen (check the Performance panel).

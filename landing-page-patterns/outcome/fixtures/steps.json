@@ -1,0 +1,13 @@
+[
+  {"expect": ".hero h1"},
+  {"js": "['#features','#how','#pricing','#faq','#start'].every((s) => document.querySelector(s))", "name": "all landing sections present"},
+  {"js": "document.querySelectorAll('h1').length === 1", "name": "exactly one h1"},
+  {"js": "(() => { const hs=[...document.querySelectorAll('h1,h2,h3')].map(h=>+h.tagName[1]); return hs.every((l,i)=> i===0 || l - hs[i-1] <= 1); })()", "name": "heading levels do not skip"},
+  {"js": "!!document.querySelector('meta[name=description]') && !!document.querySelector('meta[property=\"og:title\"]')", "name": "meta description and og:title"},
+  {"click": ".billing [data-period=yearly]"},
+  {"js": "document.querySelector('.featured .price span').textContent === '$23' && document.querySelector('[data-period=yearly]').getAttribute('aria-pressed') === 'true'", "name": "yearly pricing toggle updates prices"},
+  {"click": ".faq summary"},
+  {"js": "document.querySelector('.faq details').open", "name": "FAQ item opens"},
+  {"max_width": 860, "js": "getComputedStyle(document.querySelector('.plans')).gridTemplateColumns.split(' ').length === 1", "name": "plans stack on phones"},
+  {"min_width": 861, "js": "getComputedStyle(document.querySelector('.plans')).gridTemplateColumns.split(' ').length === 3", "name": "three plans side by side on desktop"}
+]

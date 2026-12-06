@@ -1,0 +1,15 @@
+# Run with the pack folder as the working directory.
+checks:
+  - name: hero-renders-plays-and-pauses
+    description: 390px and 1280px (+ reduced motion); fills first viewport, headline fits, video plays (not under reduced motion), pause control, no console errors, no horizontal scroll
+    run: python3 ../tools/check_page.py code --expect ".hero" --steps outcome/fixtures/steps.json --reduced-motion --wait-ms 600
+    expect_exit: 0
+    expect_regex: "RESULT OK"
+    timeout: 180
+  - name: media-budget
+    description: hero media stays small (each file under 4 MB)
+    run: python3 -c "import os,sys; fs=[os.path.join('code/media',f) for f in os.listdir('code/media')]; big=[f for f in fs if os.path.getsize(f)>4*1024*1024]; print('big:',big); sys.exit(1 if big else 0)"
+    expect_exit: 0
+rubric:
+  - Headline contrast >= 4.5:1 against the brightest video frame under the scrim.
+  - LCP element is the poster or the headline, under 2.5 s on a mid phone.

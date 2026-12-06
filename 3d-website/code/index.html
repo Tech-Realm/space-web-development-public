@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>3D website starter</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js" } }
+  </script>
+</head>
+<body>
+  <canvas id="scene" class="scene" aria-hidden="true"></canvas>
+  <div class="scene-fallback" aria-hidden="true"></div>
+  <header class="top"><a class="brand" href="#">Prism Labs</a><a class="pill" href="#contact">Book a demo</a></header>
+  <main>
+    <section class="panel" data-step="0">
+      <p class="kicker">Spatial computing studio</p>
+      <h1>Objects that explain themselves.</h1>
+      <p class="lead">We turn products into interactive 3D stories that load fast and work on every phone.</p>
+      <a class="btn" href="#how">See how <span aria-hidden="true">&darr;</span></a>
+    </section>
+    <section class="panel right" id="how" data-step="1">
+      <h2>Scroll moves the camera</h2>
+      <p>Each section sets a camera target. The scene eases toward it, so scrolling feels like a guided tour.</p>
+    </section>
+    <section class="panel" data-step="2">
+      <h2>Light on budget</h2>
+      <p>One mesh, two lights, capped pixel ratio, paused when the tab is hidden. Under 150 KB of JS from the CDN.</p>
+    </section>
+    <section class="panel center" id="contact" data-step="3">
+      <h2>Ready when you are.</h2>
+      <a class="btn" href="mailto:hello@example.com">Talk to us</a>
+    </section>
+  </main>
+  <script type="module" src="scene.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+name: footer
+version: 1.0.0
+category: build
+summary: Site footer with brand blurb, validated newsletter form (no key in the browser), three link columns that become two on phones, outline wordmark, legal row and smooth back-to-top. Plain HTML/CSS/JS.
+needs:
+  env: []
+  tools: [python3, playwright-python, chromium]
+tested_with: [claude-opus-5-5]
+license: MIT
+rights: Our own code and spec (TechRealm / NovaMotion). refs/ link NovaMotion originals by id; nothing third-party is copied.
+public_candidate: true
+status: tested
+routes:
+  - id: static-local
+    cost: local
+    run: python3 -m http.server -d code 8080
+    needs: {tools: [python3]}
+    note: "plain HTML/CSS/JS, no account or key; copy into any stack"
+level: L2
+outcome_id: "footer"
+outcome: "Site footer with brand blurb, validated newsletter form (no key in the browser), three link columns that become two on phones, outline wordmark, legal row and smooth back-to-top. Plain HTML/CSS/JS."
+inputs: "see spec/SPEC.md Steps"
+tools: "python3, playwright-python, chromium"
+compute: own
+domain_knowledge: "spec/SPEC.md + spec/source.md"
+evidence: "outcome/results.json (run r_b4a6df0351, route static-local, 2026-12-04; 1 checks passed)"
+compatibility: "macOS 15+ (author machine); others untested"
+paid_required: false
+own_route: static-local

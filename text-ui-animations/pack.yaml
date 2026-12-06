@@ -1,0 +1,29 @@
+name: text-ui-animations
+version: 1.0.0
+category: build
+summary: Dependency-free text and UI animation kit driven by data attributes: split-word reveal on scroll, typewriter, scramble, seamless marquee, eased counters, magnetic button, draw-in underline. Accessible labels kept, everything static under reduced motion.
+needs:
+  env: []
+  tools: [python3, playwright-python, chromium]
+tested_with: [claude-opus-5-5]
+license: MIT
+rights: Our own code and spec. refs/ link NovaMotion originals by id; annnimate and prompt-motion items are private third-party references only.
+public_candidate: true
+status: tested
+routes:
+  - id: static-local
+    cost: local
+    run: python3 -m http.server -d code 8080
+    needs: {tools: [python3]}
+    note: "plain HTML/CSS/JS, no account or key; copy into any stack"
+level: L2
+outcome_id: "text-ui-animations"
+outcome: "Dependency-free text and UI animation kit driven by data attributes: split-word reveal on scroll, typewriter, scramble, seamless marquee, eased counters, magnetic button, draw-in underline. Accessible labels kept, everything static under reduced motion."
+inputs: "see spec/SPEC.md Steps"
+tools: "python3, playwright-python, chromium"
+compute: own
+domain_knowledge: "spec/SPEC.md + spec/source.md"
+evidence: "outcome/results.json (run r_f0b6c61988, route static-local, 2026-12-04; 1 checks passed)"
+compatibility: "macOS 15+ (author machine); others untested"
+paid_required: false
+own_route: static-local

@@ -1,0 +1,29 @@
+name: minimal-website
+version: 1.0.0
+category: build
+summary: Editorial one-page site (portfolio, studio or solo product) in plain HTML/CSS: sticky translucent bar, display statement, numbered work list, about with facts, big contact link with copy-to-clipboard, automatic dark mode. No framework, no webfont.
+needs:
+  env: []
+  tools: [python3, playwright-python, chromium]
+tested_with: [claude-opus-5-5]
+license: MIT
+rights: Our own code and spec. refs/ link NovaMotion originals by id; Internal Gallery mirrors are private references only.
+public_candidate: true
+status: tested
+routes:
+  - id: static-local
+    cost: local
+    run: python3 -m http.server -d code 8080
+    needs: {tools: [python3]}
+    note: "plain HTML/CSS/JS, no account or key; copy into any stack"
+level: L2
+outcome_id: "minimal-website"
+outcome: "Editorial one-page site (portfolio, studio or solo product) in plain HTML/CSS: sticky translucent bar, display statement, numbered work list, about with facts, big contact link with copy-to-clipboard, automatic dark mode. No framework, no webfont."
+inputs: "see spec/SPEC.md Steps"
+tools: "python3, playwright-python, chromium"
+compute: own
+domain_knowledge: "spec/SPEC.md + spec/source.md"
+evidence: "outcome/results.json (run r_d26b73e3ca, route static-local, 2026-12-04; 2 checks passed)"
+compatibility: "macOS 15+ (author machine); others untested"
+paid_required: false
+own_route: static-local

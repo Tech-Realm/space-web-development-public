@@ -1,0 +1,29 @@
+name: 3d-website
+version: 1.0.0
+category: build
+summary: Three.js scene fixed behind normal HTML content with a scroll-driven camera tour (one stop per section), pointer parallax, capped pixel ratio, pause when hidden, static frame under reduced motion and a CSS fallback without WebGL. No build step (import map + CDN).
+needs:
+  env: []
+  tools: [python3, playwright-python, chromium, network (jsdelivr CDN for three@0.170.0)]
+tested_with: [claude-opus-5-5]
+license: MIT
+rights: Our own code and spec. three.js (MIT) is loaded from the jsdelivr CDN, not vendored. refs/ link NovaMotion originals by id.
+public_candidate: true
+status: tested
+routes:
+  - id: static-local
+    cost: local
+    run: python3 -m http.server -d code 8080
+    needs: {tools: [python3]}
+    note: "three.js from the jsdelivr CDN; no account or key"
+level: L2
+outcome_id: "3d-website"
+outcome: "Three.js scene fixed behind normal HTML content with a scroll-driven camera tour (one stop per section), pointer parallax, capped pixel ratio, pause when hidden, static frame under reduced motion and a CSS fallback without WebGL. No build step (import map + CDN)."
+inputs: "see spec/SPEC.md Steps"
+tools: "python3, playwright-python, chromium, network (jsdelivr CDN for three@0.170.0)"
+compute: own
+domain_knowledge: "spec/SPEC.md + spec/source.md"
+evidence: "outcome/results.json (run r_fa9e8d46bb, route static-local, 2026-12-04; 1 checks passed)"
+compatibility: "macOS 15+ (author machine); others untested"
+paid_required: false
+own_route: static-local

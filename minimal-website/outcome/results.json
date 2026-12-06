@@ -1,0 +1,96 @@
+{
+  "1.0.0": {
+    "at": "2026-12-04",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 12.94
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T00:17:50",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "static-local",
+        "run": "r_6bec04e8d4",
+        "secs": 7.66
+      },
+      {
+        "at": "2026-12-04T10:30:06",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "static-local",
+        "run": "r_adbf9a9eac",
+        "secs": 8.88
+      },
+      {
+        "at": "2026-12-04T10:35:47",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "static-local",
+        "run": "r_d26b73e3ca",
+        "secs": 9.97
+      },
+      {
+        "at": "2026-12-04T18:03:59",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "static-local",
+        "run": "r_d31854eb05",
+        "secs": 11.37
+      },
+      {
+        "at": "2026-12-04T18:04:14",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "static-local",
+        "run": "r_bb1a9209cd",
+        "secs": 14.86
+      },
+      {
+        "at": "2026-12-04T18:14:36",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "static-local",
+        "run": "r_97eafdb7cd",
+        "secs": 18.27
+      },
+      {
+        "at": "2026-12-04T18:14:53",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "static-local",
+        "run": "r_664d44c57a",
+        "secs": 16.08
+      },
+      {
+        "at": "2026-12-04T18:15:09",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "static-local",
+        "run": "r_a6bed26096",
+        "secs": 16.41
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 2,
+    "reliability": {
+      "ok": 8,
+      "total": 8
+    },
+    "route": "static-local",
+    "run": "r_a6bed26096",
+    "secs": 16.41,
+    "total": 2
+  }
+}

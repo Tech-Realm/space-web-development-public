@@ -1,0 +1,12 @@
+# Run with the pack folder as the working directory. Needs: pip install playwright && python3 -m playwright install chromium
+checks:
+  - name: renders-mobile-desktop-and-drawer-works
+    description: 390px and 1280px, normal and reduced motion; no horizontal scroll, no console errors, drawer opens/closes, header solid after scroll
+    run: python3 ../tools/check_page.py code --expect "header .brand" --steps outcome/fixtures/steps.json --reduced-motion
+    expect_exit: 0
+    expect_regex: "RESULT OK"
+    timeout: 180
+rubric:
+  - Header text keeps 4.5:1 contrast in both the top and the scrolled state.
+  - Tab order is brand, links, actions; the drawer traps nothing and Esc closes it.
+  - Only one menu button and one primary CTA are visible at any width.

@@ -1,0 +1,13 @@
+[
+  {"scroll": 99999},
+  {"expect": ".footer-cols a"},
+  {"click": "#newsletter button"},
+  {"js": "document.getElementById('nl-msg').dataset.kind === 'err'", "name": "empty email shows an error"},
+  {"js": "(() => { const i = document.getElementById('nl-email'); i.value = 'test@example.com'; document.querySelector('#newsletter button').click(); return true; })()", "name": "submit a valid email"},
+  {"wait": 300},
+  {"js": "document.getElementById('nl-msg').dataset.kind === 'ok'", "name": "valid email shows success"},
+  {"max_width": 520, "js": "getComputedStyle(document.querySelector('.footer-cols')).gridTemplateColumns.split(' ').length === 2", "name": "two link columns on phones"},
+  {"min_width": 861, "js": "getComputedStyle(document.querySelector('.footer-top')).gridTemplateColumns.split(' ').length === 2", "name": "brand + columns side by side on desktop"},
+  {"click": "#to-top", "settle": 1200},
+  {"js": "window.scrollY < 5", "name": "back to top scrolls to 0"}
+]

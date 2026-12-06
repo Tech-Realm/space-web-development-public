@@ -1,0 +1,29 @@
+name: landing-page-patterns
+version: 1.0.0
+category: build
+summary: Complete SaaS landing page in plain HTML/CSS/JS with the proven section order (nav, hero + product shot, logos, features, how it works, pricing with monthly/yearly toggle, testimonials, FAQ, CTA band, footer), SEO meta and structural checks.
+needs:
+  env: []
+  tools: [python3, playwright-python, chromium]
+tested_with: [claude-opus-5-5]
+license: MIT
+rights: Our own code, copy and spec (demo brand "Relay" is fictional). refs/ link NovaMotion originals by id.
+public_candidate: true
+status: tested
+routes:
+  - id: static-local
+    cost: local
+    run: python3 -m http.server -d code 8080
+    needs: {tools: [python3]}
+    note: "plain HTML/CSS/JS, no account or key; copy into any stack"
+level: L2
+outcome_id: "landing-page-patterns"
+outcome: "Complete SaaS landing page in plain HTML/CSS/JS with the proven section order (nav, hero + product shot, logos, features, how it works, pricing with monthly/yearly toggle, testimonials, FAQ, CTA band, footer), SEO meta and structural checks."
+inputs: "see spec/SPEC.md Steps"
+tools: "python3, playwright-python, chromium"
+compute: own
+domain_knowledge: "spec/SPEC.md + spec/source.md"
+evidence: "outcome/results.json (run r_7b7d73341f, route static-local, 2026-12-04; 1 checks passed)"
+compatibility: "macOS 15+ (author machine); others untested"
+paid_required: false
+own_route: static-local

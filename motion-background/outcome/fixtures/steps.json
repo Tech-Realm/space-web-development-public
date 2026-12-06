@@ -1,0 +1,12 @@
+[
+  {"expect": "#mesh h1"},
+  {"js": "['webgl','fallback'].includes(document.getElementById('shader-canvas').dataset.mode)", "name": "shader canvas initialised (webgl or fallback)"},
+  {"js": "(() => { const c = document.getElementById('shader-canvas'); return c.dataset.mode !== 'webgl' || +c.dataset.frames >= 1; })()", "name": "shader drew at least one frame"},
+  {"js": "(() => { const c = document.getElementById('shader-canvas'); return c.dataset.mode !== 'webgl' || c.width <= Math.ceil(c.clientWidth * 1.5); })()", "name": "shader DPR capped"},
+  {"js": "document.getElementById('video').querySelector('video').paused", "name": "video paused while off-screen"},
+  {"js": "(document.getElementById('video').scrollIntoView(), true)", "name": "scroll to video section"},
+  {"wait": 1200},
+  {"js": "(() => { const v = document.querySelector('[data-bg-video]'); return matchMedia('(prefers-reduced-motion: reduce)').matches ? v.paused : !v.paused; })()", "name": "video plays on screen (paused under reduced motion)"},
+  {"click": "#bg-toggle"},
+  {"js": "document.documentElement.dataset.motion === (matchMedia('(prefers-reduced-motion: reduce)').matches ? 'on' : 'off')", "name": "motion toggle flips state"}
+]

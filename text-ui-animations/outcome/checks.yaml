@@ -1,0 +1,11 @@
+# Run with the pack folder as the working directory.
+checks:
+  - name: animations-run-and-resolve
+    description: 390px and 1280px (+ reduced motion); split reveal, accessible labels, scramble resolves, counter exact, marquee duplicated/animated (static under reduced motion), no console errors, no horizontal scroll
+    run: python3 ../tools/check_page.py code --expect "h1" --steps outcome/fixtures/steps.json --reduced-motion
+    expect_exit: 0
+    expect_regex: "RESULT OK"
+    timeout: 240
+rubric:
+  - No effect delays reading the hero headline by more than 1 s.
+  - Under reduced motion every element shows its final state immediately.

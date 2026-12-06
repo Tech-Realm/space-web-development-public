@@ -1,0 +1,29 @@
+name: hero-section
+version: 1.0.0
+category: build
+summary: Full-viewport hero with a looping background video (manual loop with 0.5 s fade so the seam never shows), poster fallback, scrim for contrast, glass nav, display headline and CTA pair. Pauses off-screen, honours reduced motion and Save-Data, has a pause control.
+needs:
+  env: []
+  tools: [python3, playwright-python, chromium, ffmpeg (optional, to encode your own loop)]
+tested_with: [claude-opus-5-5]
+license: MIT
+rights: Our own code, spec and generated demo media (media/hero-loop.* made with ffmpeg gradients). refs/ link NovaMotion originals by id; nothing third-party is copied.
+public_candidate: true
+status: tested
+routes:
+  - id: static-local
+    cost: local
+    run: python3 -m http.server -d code 8080
+    needs: {tools: [python3]}
+    note: "plain HTML/CSS/JS, no account or key; copy into any stack"
+level: L2
+outcome_id: "hero-section"
+outcome: "Full-viewport hero with a looping background video (manual loop with 0.5 s fade so the seam never shows), poster fallback, scrim for contrast, glass nav, display headline and CTA pair. Pauses off-screen, honours reduced motion and Save-Data, has a pause control."
+inputs: "see spec/SPEC.md Steps"
+tools: "python3, playwright-python, chromium, ffmpeg (optional, to encode your own loop)"
+compute: own
+domain_knowledge: "spec/SPEC.md + spec/source.md"
+evidence: "outcome/results.json (run r_35789687d2, route static-local, 2026-12-04; 2 checks passed)"
+compatibility: "macOS 15+ (author machine); others untested"
+paid_required: false
+own_route: static-local

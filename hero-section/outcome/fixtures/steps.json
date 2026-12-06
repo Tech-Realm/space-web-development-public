@@ -1,0 +1,10 @@
+[
+  {"expect": ".hero-title"},
+  {"expect": ".btn-primary"},
+  {"js": "document.querySelector('.hero').getBoundingClientRect().height >= window.innerHeight - 1", "name": "hero fills the first viewport"},
+  {"js": "document.getElementById('hero-title').getBoundingClientRect().right <= window.innerWidth", "name": "headline fits the viewport"},
+  {"wait": 1200},
+  {"js": "(() => { const v = document.getElementById('hero-video'); const rm = matchMedia('(prefers-reduced-motion: reduce)').matches; return rm ? v.paused : (!v.paused && v.currentTime > 0); })()", "name": "video plays (paused under reduced motion)"},
+  {"click": "#video-toggle"},
+  {"js": "document.getElementById('hero-video').paused && document.getElementById('video-toggle').textContent === 'Play'", "name": "pause control works"}
+]

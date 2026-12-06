@@ -1,0 +1,13 @@
+[
+  {"wait": 1200},
+  {"js": "document.querySelector('[data-split]').classList.contains('in')", "name": "split headline revealed when in view"},
+  {"js": "document.querySelector('[data-split]').getAttribute('aria-label').startsWith('Words rise')", "name": "split text keeps an accessible label"},
+  {"js": "(document.querySelector('[data-scramble]').scrollIntoView(), true)", "name": "scroll to scramble"},
+  {"wait": 2200},
+  {"js": "document.querySelector('[data-scramble]').textContent === 'Decrypting the brief'", "name": "scramble resolves to the real text"},
+  {"js": "(document.querySelector('[data-count]').scrollIntoView(), true)", "name": "scroll to counters"},
+  {"wait": 2000},
+  {"js": "document.querySelector('[data-count]').textContent.replace(/\\D/g,'') === '1280'", "name": "counter ends on the exact value"},
+  {"js": "(() => { const rm = matchMedia('(prefers-reduced-motion: reduce)').matches; const n = document.querySelectorAll('.marquee-track li').length; return rm ? n === 6 : n === 12; })()", "name": "marquee duplicated once (not under reduced motion)"},
+  {"js": "(() => { const rm = matchMedia('(prefers-reduced-motion: reduce)').matches; return rm || getComputedStyle(document.querySelector('.marquee-track')).animationName === 'marquee'; })()", "name": "marquee animates (static under reduced motion)"}
+]

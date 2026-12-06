@@ -1,0 +1,13 @@
+[
+  {"max_width": 860, "expect": "#nav-toggle"},
+  {"max_width": 860, "hidden": "#nav-drawer"},
+  {"max_width": 860, "click": "#nav-toggle"},
+  {"max_width": 860, "expect": "#nav-drawer a[href='#pricing']"},
+  {"max_width": 860, "js": "document.getElementById('nav-toggle').getAttribute('aria-expanded') === 'true'", "name": "aria-expanded true when open"},
+  {"max_width": 860, "press": "Escape"},
+  {"max_width": 860, "hidden": "#nav-drawer"},
+  {"min_width": 861, "expect": ".nav-links a[href='#pricing']"},
+  {"min_width": 861, "hidden": "#nav-toggle"},
+  {"scroll": 600},
+  {"js": "document.getElementById('site-header').dataset.state === 'scrolled'", "name": "header solid after scroll"}
+]

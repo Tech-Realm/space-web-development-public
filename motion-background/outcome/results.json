@@ -1,0 +1,87 @@
+{
+  "1.0.0": {
+    "at": "2026-12-04",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 18.44
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T00:18:03",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "static-local",
+        "run": "r_c64211bdd2",
+        "secs": 13.67
+      },
+      {
+        "at": "2026-12-04T10:30:13",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "static-local",
+        "run": "r_b9a1c159cf",
+        "secs": 13.93
+      },
+      {
+        "at": "2026-12-04T10:35:56",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "static-local",
+        "run": "r_afd6ef951d",
+        "secs": 19.06
+      },
+      {
+        "at": "2026-12-04T18:04:14",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "static-local",
+        "run": "r_6b7526e185",
+        "secs": 20.71
+      },
+      {
+        "at": "2026-12-04T18:14:49",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "static-local",
+        "run": "r_3367c1f3c8",
+        "secs": 23.55
+      },
+      {
+        "at": "2026-12-04T18:15:09",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "static-local",
+        "run": "r_dbb7e52033",
+        "secs": 19.61
+      },
+      {
+        "at": "2026-12-04T18:15:28",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "static-local",
+        "run": "r_b92791ae85",
+        "secs": 18.57
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 1,
+    "reliability": {
+      "ok": 7,
+      "total": 7
+    },
+    "route": "static-local",
+    "run": "r_b92791ae85",
+    "secs": 18.57,
+    "total": 1
+  }
+}

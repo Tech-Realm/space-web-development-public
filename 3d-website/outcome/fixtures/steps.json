@@ -1,0 +1,9 @@
+[
+  {"wait": 1500},
+  {"js": "document.documentElement.dataset.webgl === 'off' || document.documentElement.dataset.scene === 'ready'", "name": "three.js scene ready (or CSS fallback)"},
+  {"js": "document.documentElement.dataset.webgl === 'off' || +document.getElementById('scene').dataset.frames >= 1", "name": "scene rendered at least one frame"},
+  {"js": "(() => { const c = document.getElementById('scene'); return document.documentElement.dataset.webgl === 'off' || c.width <= Math.ceil(window.innerWidth * 1.75); })()", "name": "pixel ratio capped"},
+  {"js": "(() => { const rm = matchMedia('(prefers-reduced-motion: reduce)').matches; const f = +document.getElementById('scene').dataset.frames; return rm ? f < 30 : f > 10; })()", "name": "animates (static under reduced motion)"},
+  {"scroll": 1800},
+  {"expect": "#contact .btn"}
+]

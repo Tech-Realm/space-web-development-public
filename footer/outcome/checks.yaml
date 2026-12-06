@@ -1,0 +1,11 @@
+# Run with the pack folder as the working directory.
+checks:
+  - name: footer-renders-and-form-validates
+    description: 390px and 1280px (+ reduced motion); no horizontal scroll, no console errors, newsletter error/success states, responsive columns, back to top
+    run: python3 ../tools/check_page.py code --expect ".site-footer" --steps outcome/fixtures/steps.json --reduced-motion
+    expect_exit: 0
+    expect_regex: "RESULT OK"
+    timeout: 180
+rubric:
+  - Footer text keeps 4.5:1 contrast on the footer background.
+  - The newsletter form posts only to our own endpoint; no third-party key in the page source.

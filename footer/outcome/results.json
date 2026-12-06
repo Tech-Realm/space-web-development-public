@@ -1,0 +1,87 @@
+{
+  "1.0.0": {
+    "at": "2026-12-04",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 21.75
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T00:17:24",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "static-local",
+        "run": "r_f02c58b620",
+        "secs": 16.07
+      },
+      {
+        "at": "2026-12-04T10:30:03",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "static-local",
+        "run": "r_bb740c1041",
+        "secs": 18.4
+      },
+      {
+        "at": "2026-12-04T10:35:32",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "static-local",
+        "run": "r_b4a6df0351",
+        "secs": 18.13
+      },
+      {
+        "at": "2026-12-04T18:03:59",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "static-local",
+        "run": "r_4bbddbed7a",
+        "secs": 30.29
+      },
+      {
+        "at": "2026-12-04T18:14:36",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "static-local",
+        "run": "r_6d019dbf69",
+        "secs": 22.75
+      },
+      {
+        "at": "2026-12-04T18:15:00",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "static-local",
+        "run": "r_b4f3b30cd3",
+        "secs": 23.53
+      },
+      {
+        "at": "2026-12-04T18:15:23",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "static-local",
+        "run": "r_c9d566d5ae",
+        "secs": 23.08
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 1,
+    "reliability": {
+      "ok": 7,
+      "total": 7
+    },
+    "route": "static-local",
+    "run": "r_c9d566d5ae",
+    "secs": 23.08,
+    "total": 1
+  }
+}

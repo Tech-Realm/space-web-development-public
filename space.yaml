@@ -1,0 +1,9 @@
+id: web-development-public
+title: "Web development (public packs)"
+category: build
+category_title: "Build"
+visibility: public-approved
+owner: waleed
+description: "Public packs from the web-development space: 8 reviewed public-candidate packs."
+license: MIT
+env: []
